@@ -31,7 +31,7 @@ function Header({ dark, onToggle }) {
           {NAV.map((l) => <a key={l.href} href={l.href} className="nav-link">{l.label}</a>)}
         </div>
         <ThemeSwitch isDark={dark} onToggle={onToggle} />
-        <a className="btn btn-primary" href={RESUME_URL} download="Kamraan_Mulani_Resume.docx" style={{ whiteSpace: 'nowrap', flex: 'none' }}>Résumé ↓</a>
+        <a className="btn btn-primary" href={RESUME_URL} download="Kamraan_Mulani_Resume.pdf" style={{ whiteSpace: 'nowrap', flex: 'none' }}>Résumé ↓</a>
       </nav>
     </header>
   );
