@@ -109,6 +109,14 @@ export const EXPERIENCE = [
       'Led a team of 3 to build StatementInsight, an automated bank-statement analysis platform. It parses 9 bank formats with bank-specific parsers and layout-aware table extraction, processing a 300-page statement in about 40 seconds with running-balance validation.',
       'Built FastAPI services for 6 analytics modules: income stability, FOIR/DTI and EMI detection with a what-if loan simulator, EOD balance and AMB liquidity trends, semantic spend categorization (all-MiniLM-L6-v2), fraud and tamper risk signals, and an explainable 0-100 financial health score.',
     ],
+    post: {
+      label: 'On site · TIH IIT Bombay',
+      img: '/projects/tih-office.webp',
+      w: 591, h: 748,
+      alt: 'Kamraan Mulani at the TIH IIT Bombay office reception, in front of the illuminated TIH logo',
+      quote: 'Building StatementInsight with a team of 3, turning 300-page bank statements into lending decisions in about 40 seconds.',
+      meta: 'Technology Innovation Hub · IIT Bombay',
+    },
   },
   {
     when: 'Dec 2025 - Jan 2026',
@@ -119,6 +127,8 @@ export const EXPERIENCE = [
       'Implemented rule-based data-quality and verification logic with structured reporting in Python, optimized for offline, privacy-sensitive, government-grade deployment.',
     ],
     post: {
+      label: 'LinkedIn post',
+      cta: 'View post on LinkedIn →',
       href: 'https://www.linkedin.com/posts/kamraan-mulani-944166223_nationalinformaticscentre-nic-digitalindia-ugcPost-7412190062936834049-qx6e/',
       img: '/projects/nic-linkedin.webp',
       w: 720, h: 910,

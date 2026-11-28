@@ -11,6 +11,13 @@ const sectionStyle = { borderTop: '2px solid var(--color-text)', padding: '28px 
 const gridStyle = { display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(min(100%,300px),1fr))', borderTop: DIV, borderLeft: DIV };
 const cellStyle = { padding: 24, borderRight: DIV, borderBottom: DIV, display: 'flex', flexDirection: 'column' };
 
+// Photo card under an experience entry; a link when the photo comes from a post.
+function PostCard({ post, children }) {
+  return post.href
+    ? <a className="pm-frame post-card" href={post.href} target="_blank" rel="noopener noreferrer">{children}</a>
+    : <div className="pm-frame post-card">{children}</div>;
+}
+
 function SectionHead({ n, title }) {
   return (
     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px 48px', alignItems: 'baseline', marginBottom: 28 }}>
@@ -107,21 +114,21 @@ function Experience() {
             {e.points.map((pt) => <li key={pt}>{pt}</li>)}
           </ul>
           {e.post && (
-            <a className="pm-frame post-card" href={e.post.href} target="_blank" rel="noopener noreferrer">
+            <PostCard post={e.post}>
               <span className="pm-bar" aria-hidden="true">
                 <span className="pm-dots"><i></i><i></i><i></i></span>
-                <span className="pm-url">LinkedIn post</span>
-                <span className="pm-open">Open ↗</span>
+                <span className="pm-url">{e.post.label}</span>
+                {e.post.href && <span className="pm-open">Open ↗</span>}
               </span>
               <span className="post-body">
                 <img className="post-img" src={e.post.img} width={e.post.w} height={e.post.h} alt={e.post.alt} loading="lazy" decoding="async" />
                 <span className="post-text">
                   <span className="post-quote">“{e.post.quote}”</span>
                   <span className="post-meta">{e.post.meta}</span>
-                  <span className="post-cta">View post on LinkedIn →</span>
+                  {e.post.cta && <span className="post-cta">{e.post.cta}</span>}
                 </span>
               </span>
-            </a>
+            </PostCard>
           )}
         </div>
       ))}
