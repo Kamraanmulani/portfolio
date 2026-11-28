@@ -1,9 +1,10 @@
 export const EMAIL = 'kamraanmulani8284@gmail.com';
 export const RESUME_URL = '/Kamraan_Mulani_Resume.pdf';
 
-// Web3Forms access key for the contact form (free at web3forms.com; safe to expose in the browser).
-// Set VITE_WEB3FORMS_KEY in Vercel, or paste the key here. Empty = form opens the visitor's email app instead.
-export const CONTACT_FORM_KEY = import.meta.env.VITE_WEB3FORMS_KEY || '';
+// Web3Forms access key for the contact form. Web3Forms keys are meant to be public (they only
+// let people send messages to the inbox they were created for), so it lives in the code.
+// VITE_WEB3FORMS_KEY can override it, e.g. to point a test build at a different inbox.
+export const CONTACT_FORM_KEY = import.meta.env.VITE_WEB3FORMS_KEY || 'e1a4b7c0-3653-4c63-90f7-51de0f0470f9';
 
 export const LINKS = {
   github: 'https://github.com/Kamraanmulani',

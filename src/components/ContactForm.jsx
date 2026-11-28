@@ -20,13 +20,7 @@ function validate(v) {
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function deliver(v) {
-  if (!CONTACT_FORM_KEY) {
-    // No form service configured yet: hand off to the visitor's email app.
-    const subject = encodeURIComponent(`[kamraan.in] ${v.topic} from ${v.name}`);
-    const body = encodeURIComponent(`${v.message}\n\n${v.name}\n${v.email}`);
-    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
-    return 'mailto';
-  }
+  if (!CONTACT_FORM_KEY) throw new Error('Contact form key is not configured');
   const res = await fetch('https://api.web3forms.com/submit', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -62,7 +56,7 @@ export default function ContactForm() {
   const [v, setV] = useState(empty);
   const [errors, setErrors] = useState({});
   const [touched, setTouched] = useState(false);
-  const [phase, setPhase] = useState('idle'); // idle | sending | sent | mailto | failed
+  const [phase, setPhase] = useState('idle'); // idle | sending | sent | failed
   const [step, setStep] = useState(0);
   const card = useRef(null);
   const msgRef = useRef(null);
@@ -122,7 +116,7 @@ export default function ContactForm() {
 
   const reset = () => { setV(empty); setErrors({}); setTouched(false); setPhase('idle'); };
 
-  const done = phase === 'sent' || phase === 'mailto';
+  const done = phase === 'sent';
   const count = v.message.length;
 
   return (
@@ -136,11 +130,9 @@ export default function ContactForm() {
       {done ? (
         <div className="cf-done" aria-live="polite">
           <div className="cf-wipe" aria-hidden="true"></div>
-          <span className="cf-big">{phase === 'sent' ? 'Sent.' : 'Almost.'}</span>
+          <span className="cf-big">Sent.</span>
           <p className="cf-done-text">
-            {phase === 'sent'
-              ? <>Thanks, {v.name.split(' ')[0]}. Your message is in my inbox and I’ll reply to <strong>{v.email}</strong>.</>
-              : <>Your email app should have opened with the message written for you. Just hit send. If it didn’t open, write to <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</>}
+            Thanks, {v.name.split(' ')[0]}. Your message is in my inbox and I’ll reply to <strong>{v.email}</strong>.
           </p>
           <button type="button" className="btn btn-secondary cf-again" onClick={reset}>Write another →</button>
         </div>
