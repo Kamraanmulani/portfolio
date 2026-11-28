@@ -34,6 +34,28 @@ export const PROJECTS = [
       { label: 'Live site →', href: 'https://kavach-one-black.vercel.app/' },
       { label: 'Demo video →', href: 'https://drive.google.com/file/d/1V0KdG2u4lvbB9lnM9rhn9Yrv20AwHgxu/view?usp=sharing' },
     ],
+    media: [
+      {
+        kind: 'browser',
+        label: 'kavach-one-black.vercel.app',
+        href: 'https://kavach-one-black.vercel.app/',
+        light: '/projects/kavach-hero-light.webp',
+        dark: '/projects/kavach-hero-dark.webp',
+        w: 1000, h: 625,
+        alt: 'Kavach website: “The scammer calls. Kavach answers.” beside a live simulated call where a fake CBI officer is scored 65, suspicious',
+        caption: 'The live site replays a fake “CBI officer” call and scores the scam risk as it happens.',
+      },
+      {
+        kind: 'phone',
+        label: 'Elder’s phone',
+        href: 'https://kavach-one-black.vercel.app/#/elder',
+        light: '/projects/kavach-elder-light.webp',
+        dark: '/projects/kavach-elder-dark.webp',
+        w: 320, h: 593,
+        alt: 'Kavach elder app: “Kavach is answering for you” in English and Hindi, with a large Talk to Kavach button',
+        caption: 'The elder’s view, in English and Hindi.',
+      },
+    ],
   },
   {
     meta: 'Oct 2026 · Insurance · Vision',
@@ -50,7 +72,31 @@ export const PROJECTS = [
     body: 'An open-source npm toolkit that finds the best RAG setup for your own documents. It benchmarks and tunes retrieval (chunking, HyDE, hybrid search, reranking), then routes each query automatically to return accurate, cited answers.',
     highlight: '2,200+ downloads on npm.',
     tags: ['JavaScript', 'Node.js', 'LangChain', 'OpenAI', 'Qdrant', 'Docker'],
-    links: [{ label: 'View code →', href: 'https://github.com/Kamraanmulani/ragforge' }, { label: 'npm →', href: 'https://www.npmjs.com/package/ragforge' }],
+    links: [
+      { label: 'View code →', href: 'https://github.com/Kamraanmulani/ragforge' },
+      { label: 'Live site →', href: 'https://ragforge-wheat.vercel.app/' },
+      { label: 'npm →', href: 'https://www.npmjs.com/package/ragforge' },
+    ],
+    media: [
+      {
+        kind: 'browser',
+        label: 'ragforge-wheat.vercel.app',
+        href: 'https://ragforge-wheat.vercel.app/',
+        src: '/projects/ragforge-hero.webp',
+        w: 1000, h: 625,
+        alt: 'ragforge website: “Find the RAG setup that works on your docs. Then ship it.” beside an eval scoreboard where plain search is recommended',
+        caption: 'A real eval scoreboard: plain search wins, and HyDE costs 350× more per query.',
+      },
+      {
+        kind: 'browser',
+        label: 'Live router demo',
+        href: 'https://ragforge-wheat.vercel.app/',
+        src: '/projects/ragforge-router.webp',
+        w: 1000, h: 537,
+        alt: 'ragforge live router: the query “PostgreSQL vs MySQL for analytics” is classified as a comparison and routed to the fanout technique',
+        caption: 'Type a query and watch rf.route() pick the technique.',
+      },
+    ],
   },
 ];
 

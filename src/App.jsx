@@ -1,6 +1,7 @@
 import KMHeroWeb from './components/hero/KMHeroWeb.jsx';
 import ThemeSwitch from './components/ThemeSwitch.jsx';
 import ContactForm from './components/ContactForm.jsx';
+import ProjectMedia from './components/ProjectMedia.jsx';
 import useTheme from './useTheme.js';
 import { ACHIEVEMENTS, EMAIL, EXPERIENCE, LINKS, NAV, PROJECTS, RESUME_URL, SKILLS, WRITING_TOPICS } from './data.js';
 
@@ -84,6 +85,7 @@ function Work() {
               {p.links.map((l) => <a key={l.label} className="btn btn-ghost" href={l.href} style={{ fontSize: 15 }}>{l.label}</a>)}
             </div>
           </div>
+          {p.media && <div style={{ flex: '1 1 100%', minWidth: 0 }}><ProjectMedia media={p.media} /></div>}
         </article>
       ))}
     </section>

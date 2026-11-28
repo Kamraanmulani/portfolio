@@ -17,6 +17,47 @@ a:hover { color: var(--color-accent-600); }
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
 
+/* ── Project media ────────────────────────────────────────────────────────
+   Screenshots sit in squared Modernist frames with a hard accent shadow on
+   hover. Light/dark pairs follow the site theme. */
+.pm-grid { display: grid; gap: 16px; margin-top: 4px; align-items: start; }
+.pm-grid.pm-n2 { grid-template-columns: minmax(0, 3.1fr) minmax(0, 1fr); max-width: 640px; }
+.pm-grid.pm-n1 { grid-template-columns: minmax(0, 1fr); max-width: 480px; }
+.pm-grid.pm-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; }
+.pm-item { margin: 0; min-width: 0; }
+.pm-frame {
+  display: block; position: relative; overflow: hidden; color: var(--color-text); text-decoration: none;
+  border: 2px solid var(--color-text); background: var(--color-bg);
+  transition: transform 300ms cubic-bezier(.7,0,.2,1), box-shadow 300ms cubic-bezier(.7,0,.2,1);
+}
+a.pm-frame:hover { color: var(--color-text); transform: translate(-3px, -3px); box-shadow: 5px 5px 0 var(--color-accent); }
+a.pm-frame:focus-visible { outline-offset: 4px; }
+.pm-bar {
+  display: flex; align-items: center; gap: 8px; height: 26px; padding: 0 8px;
+  border-bottom: 2px solid var(--color-text); background: var(--color-surface);
+  font-size: 11px; font-weight: 600; white-space: nowrap;
+}
+.pm-dots { display: flex; gap: 4px; flex: none; }
+.pm-dots i { width: 7px; height: 7px; background: var(--color-neutral-400); display: block; }
+.pm-dots i:first-child { background: var(--color-accent); }
+.pm-url { overflow: hidden; text-overflow: ellipsis; min-width: 0; color: var(--color-neutral-700); }
+.pm-open { margin-left: auto; font-weight: 800; color: var(--color-accent); opacity: 0; transform: translateX(-4px); transition: opacity 200ms, transform 200ms; }
+a.pm-frame:hover .pm-open, a.pm-frame:focus-visible .pm-open { opacity: 1; transform: none; }
+.pm-phone .pm-dots { display: none; }
+.pm-img { display: block; width: 100%; height: auto; }
+.pm-frame .pm-img { transition: transform 600ms cubic-bezier(.2,.8,.2,1); }
+a.pm-frame:hover .pm-img { transform: scale(1.015); }
+.pm-dark { display: none; }
+:root[data-theme="dark"] .pm-light { display: none; }
+:root[data-theme="dark"] .pm-dark { display: block; }
+.pm-bare .pm-img { border-radius: 6px; }
+.pm-cap { margin-top: 8px; font-size: 13px; font-weight: 600; line-height: 1.45; color: var(--color-neutral-700); text-wrap: pretty; }
+
+@media (max-width: 720px) {
+  .pm-grid.pm-n2, .pm-grid.pm-pair { grid-template-columns: minmax(0, 1fr); }
+  .pm-item-phone { max-width: 160px; }
+}
+
 /* ── Contact form ─────────────────────────────────────────────────────────
    The card takes the page's theme colours (light or dark) and sits on the
    red contact band with a hard ink shadow. */
