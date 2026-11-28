@@ -1,5 +1,6 @@
 import KMHeroWeb from './components/hero/KMHeroWeb.jsx';
 import ThemeSwitch from './components/ThemeSwitch.jsx';
+import ContactForm from './components/ContactForm.jsx';
 import useTheme from './useTheme.js';
 import { ACHIEVEMENTS, EMAIL, EXPERIENCE, LINKS, NAV, PROJECTS, RESUME_URL, SKILLS, WRITING_TOPICS } from './data.js';
 
@@ -164,13 +165,24 @@ function Contact() {
     <section id="contact" style={{ background: 'var(--color-accent)', color: ink, scrollMarginTop: 60 }}>
       <div style={{ maxWidth: 1440, margin: '0 auto', padding: `clamp(48px,7vw,104px) ${PAD} 40px`, display: 'flex', flexDirection: 'column', gap: 40 }}>
         <h2 style={{ margin: 0, fontSize: 'clamp(48px,8vw,128px)', lineHeight: 0.95, letterSpacing: '-0.045em', maxWidth: '14ch', textWrap: 'balance' }}>Let’s build something that retrieves.</h2>
-        <div style={{ borderTop: `2px solid ${ink}`, paddingTop: 24, display: 'flex', flexWrap: 'wrap', gap: '20px 48px', alignItems: 'baseline' }}>
-          <a href={`mailto:${EMAIL}`} className="accent-link" style={{ flex: '2 1 420px', fontSize: 'clamp(22px,2.4vw,34px)', fontWeight: 800, letterSpacing: '-0.01em', wordBreak: 'break-word' }}>{EMAIL} →</a>
-          <div style={{ display: 'flex', flex: '1 1 320px', flexWrap: 'wrap', gap: '12px 28px', fontSize: 18, fontWeight: 800 }}>
-            <a href={LINKS.github} className="accent-link">GitHub</a>
-            <a href={LINKS.linkedin} className="accent-link">LinkedIn</a>
-            <a href={LINKS.leetcode} className="accent-link">LeetCode</a>
-            <a href={LINKS.hashnode} className="accent-link">Hashnode</a>
+        <div style={{ borderTop: `2px solid ${ink}`, paddingTop: 32, display: 'flex', flexWrap: 'wrap', gap: '40px 64px', alignItems: 'flex-start' }}>
+          <div style={{ flex: '1 1 320px', display: 'flex', flexDirection: 'column', gap: 28 }}>
+            <p style={{ margin: 0, fontSize: 'clamp(20px,1.9vw,26px)', fontWeight: 600, lineHeight: 1.35, textWrap: 'pretty' }}>
+              Hiring for an AI/ML role, need a RAG system or voice agent built, or want to collaborate? Tell me a little about it and I’ll get back to you.
+            </p>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+              <span style={{ fontSize: 14, fontWeight: 800, letterSpacing: '0.08em', textTransform: 'uppercase' }}>Or reach me directly</span>
+              <a href={`mailto:${EMAIL}`} className="accent-link" style={{ fontSize: 'clamp(18px,1.7vw,22px)', fontWeight: 800, wordBreak: 'break-word' }}>{EMAIL} →</a>
+            </div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 28px', fontSize: 18, fontWeight: 800 }}>
+              <a href={LINKS.github} className="accent-link">GitHub</a>
+              <a href={LINKS.linkedin} className="accent-link">LinkedIn</a>
+              <a href={LINKS.leetcode} className="accent-link">LeetCode</a>
+              <a href={LINKS.hashnode} className="accent-link">Hashnode</a>
+            </div>
+          </div>
+          <div style={{ flex: '2 1 520px', minWidth: 0 }}>
+            <ContactForm />
           </div>
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 32px', fontSize: 15, fontWeight: 600, justifyContent: 'space-between' }}>

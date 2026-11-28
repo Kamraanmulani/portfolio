@@ -1,6 +1,10 @@
 export const EMAIL = 'kamraanmulani8284@gmail.com';
 export const RESUME_URL = '/Kamraan_Mulani_Resume.docx';
 
+// Web3Forms access key for the contact form (free at web3forms.com; safe to expose in the browser).
+// Set VITE_WEB3FORMS_KEY in Vercel, or paste the key here. Empty = form opens the visitor's email app instead.
+export const CONTACT_FORM_KEY = import.meta.env.VITE_WEB3FORMS_KEY || '';
+
 export const LINKS = {
   github: 'https://github.com/Kamraanmulani',
   linkedin: 'https://www.linkedin.com/in/kamraan-mulani-944166223/',
