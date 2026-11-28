@@ -18,28 +18,33 @@ export const NAV = [
 
 export const PROJECTS = [
   {
-    meta: 'Feb 2026 · Insurance · Vision',
-    title: 'InsureAuto AI',
-    tagline: 'AI damage assessment for insurance claims and fraud analytics',
-    body: 'A full-stack claims platform that reads vehicle photos and video, using YOLOv10 and LLaVA 13B to detect damage, classify severity and estimate repair cost. Multi-layer fraud checks (perceptual hashing, EXIF validation and Qdrant similarity search) flag duplicate or manipulated evidence and produce an automated claim risk score.',
-    tags: ['YOLOv10', 'LLaVA 13B', 'OpenCV', 'Qdrant', 'FastAPI', 'React', 'Docker'],
-    links: [{ label: 'View code →', href: 'https://github.com/Kamraanmulani/InsureAutoAI' }],
+    meta: 'Nov 2026 · Voice AI · Security',
+    title: 'Kavach',
+    tagline: 'An AI security guard that answers phone calls for elders',
+    body: 'A voice AI built on Gnani Prisma v3.0 (speech-to-text) and Timbre v3.0 (text-to-speech) that picks up unknown calls, connects genuine callers through a private warm transfer and keeps scammers busy with a decoy persona. Every call gets an explainable 0-100 scam risk score; UPI IDs and bank details are extracted across calls, the family is alerted live, and a ready-to-file 1930 cybercrime complaint is drafted. Ships with a FastAPI + MongoDB backend, a React family dashboard and a native Kotlin (Jetpack Compose) Android app.',
+    highlight: 'Shortlisted, Gnani AI Challenge.',
+    tags: ['LiveKit Agents', 'Gnani Prisma & Timbre', 'FastAPI', 'MongoDB', 'React', 'Kotlin', 'Jetpack Compose'],
+    links: [
+      { label: 'View code →', href: 'https://github.com/Kamraanmulani/Kavach' },
+      { label: 'Live site →', href: 'https://kavach-one-black.vercel.app/' },
+      { label: 'Demo video →', href: 'https://drive.google.com/file/d/1V0KdG2u4lvbB9lnM9rhn9Yrv20AwHgxu/view?usp=sharing' },
+    ],
   },
   {
-    meta: 'Nov 2025 · Real estate · Voice',
-    title: 'Real Estate Voice Agent',
-    tagline: 'A conversational calling system that answers property inquiries',
-    body: 'Real-time, multilingual phone conversations over Twilio with LLM reasoning (OpenAI / Groq), Whisper for speech-to-text and ElevenLabs for low-latency speech. A memory-aware RAG layer combining Neo4j graph memory and Qdrant vector search recalls past calls and reasons over FAQs, pricing and property specs in PDF, Excel and Word.',
-    tags: ['Whisper', 'ElevenLabs', 'Twilio', 'LangChain', 'Neo4j', 'Qdrant'],
-    links: [{ label: 'View code →', href: 'https://github.com/Kamraanmulani/Real-Estate-Voice-Agent' }],
+    meta: 'Oct 2026 · Insurance · Vision',
+    title: 'InsureAuto AI',
+    tagline: 'Vision-language damage assessment for insurance claims and fraud analytics',
+    body: 'A full-stack claims platform for photos and video. OpenCV filters out blurry frames, YOLOv10 localizes vehicle damage and LLaVA 13B classifies its severity. Multi-layer fraud checks in FastAPI (perceptual hashing, EXIF metadata validation and Qdrant similarity search) flag duplicate or tampered evidence and drive an approve, review or reject decision.',
+    tags: ['YOLOv10', 'LLaVA 13B', 'OpenCV', 'Qdrant', 'FastAPI', 'React', 'MongoDB', 'Docker'],
+    links: [{ label: 'View code →', href: 'https://github.com/Kamraanmulani/InsureAutoAI' }],
   },
   {
     meta: 'Oct 2025 · Open source · npm',
     title: 'ragforge',
     tagline: 'Advanced RAG techniques, made simple',
-    body: 'A lightweight open-source toolkit that sharpens RAG pipelines with query expansion, hybrid semantic retrieval and reranking, built for production LLM apps.',
-    highlight: '1000+ downloads on npm.',
-    tags: ['Node.js', 'LangChain', 'OpenAI', 'Qdrant'],
+    body: 'An open-source npm toolkit that finds the best RAG setup for your own documents. It benchmarks and tunes retrieval (chunking, HyDE, hybrid search, reranking), then routes each query automatically to return accurate, cited answers.',
+    highlight: '2,200+ downloads on npm.',
+    tags: ['JavaScript', 'Node.js', 'LangChain', 'OpenAI', 'Qdrant', 'Docker'],
     links: [{ label: 'View code →', href: 'https://github.com/Kamraanmulani/ragforge' }, { label: 'npm →', href: 'https://www.npmjs.com/package/ragforge' }],
   },
 ];
@@ -50,8 +55,8 @@ export const EXPERIENCE = [
     org: 'IIT Bombay (TIH)',
     role: 'AI/ML Intern · BFSI / Fintech',
     points: [
-      'Leading a team building a bank-statement pipeline, evaluating OCR and PDF parsing to structure data across bank formats, with transaction validation and NLP categorization.',
-      'FastAPI services and analytics for income stability, recurring EMIs, cash flow, FOIR/DTI and fraud-risk indicators that support lending decisions.',
+      'Led a team of 3 to build StatementInsight, an automated bank-statement analysis platform. It parses 9 bank formats with bank-specific parsers and layout-aware table extraction, processing a 300-page statement in about 40 seconds with running-balance validation.',
+      'Built FastAPI services for 6 analytics modules: income stability, FOIR/DTI and EMI detection with a what-if loan simulator, EOD balance and AMB liquidity trends, semantic spend categorization (all-MiniLM-L6-v2), fraud and tamper risk signals, and an explainable 0-100 financial health score.',
     ],
   },
   {
@@ -59,8 +64,8 @@ export const EXPERIENCE = [
     org: 'National Informatics Centre',
     role: 'AI/ML Intern · Government of India',
     points: [
-      'Multi-stage validation pipeline combining YOLO detection and LLaVA vision-language models to structure, validate and flag anomalies across large volumes of employee image data.',
-      'Rule-based data-quality and verification logic with structured reporting, tuned for offline, privacy-sensitive, government-grade deployment.',
+      'Built a multi-stage validation pipeline combining YOLO object detection and LLaVA vision-language models to structure, validate and flag anomalies across large volumes of employee image data.',
+      'Implemented rule-based data-quality and verification logic with structured reporting in Python, optimized for offline, privacy-sensitive, government-grade deployment.',
     ],
   },
   {
@@ -68,23 +73,23 @@ export const EXPERIENCE = [
     org: 'Kloudineer Technologies',
     role: 'AI Research Intern · KloudStac',
     points: [
-      'Researched generative AI and documented the Model Context Protocol (MCP) to improve agent interoperability and context-retrieval patterns in LLM apps and RAG pipelines.',
+      'Researched generative AI and documented the Model Context Protocol (MCP) to improve AI agent interoperability and context-retrieval patterns in LLM apps and RAG pipelines.',
     ],
   },
 ];
 
 export const SKILLS = [
-  { label: 'AI / ML', items: 'Generative AI, LangChain, LangGraph, RAG, Voice agents, YOLO, LLaVA' },
+  { label: 'AI / ML', items: 'Generative AI, NLP, AI agents, Voice agents, LLM tool calling, LangChain, LangGraph, RAG, Embeddings, YOLO, LLaVA' },
   { label: 'Languages', items: 'Python, Java, JavaScript' },
-  { label: 'Frontend & backend', items: 'React, Tailwind CSS, HTML, Bootstrap, Node.js, Express, FastAPI' },
+  { label: 'Frontend & backend', items: 'React, Tailwind CSS, Node.js, Express, FastAPI, REST APIs' },
   { label: 'Databases', items: 'SQL, MongoDB, Neo4j, Qdrant, FAISS' },
-  { label: 'Tools', items: 'Git, GitHub, Docker, Postman, Vercel, Netlify, Render' },
-  { label: 'Coursework', items: 'Data structures & algorithms, DBMS, Operating systems, Cloud computing' },
+  { label: 'Tools', items: 'Git, GitHub, Docker, Pytest, Postman, Vercel, Netlify, Render' },
+  { label: 'Coursework', items: 'Data structures & algorithms, DBMS, Operating systems, Cloud computing, OOP, Computer networks' },
 ];
 
 export const ACHIEVEMENTS = [
-  { big: '3rd', text: 'Smart India Hackathon 2024: Runner-up with Abhayam, an AI women-safety surveillance system.' },
-  { big: 'Top 14', text: 'BharatGen GenAI Hackathon (DST, Govt. of India): Parenthood AI, for parents of children with ADHD & autism.' },
+  { big: '3rd', text: 'Smart India Hackathon 2024 (Ministry of Defence, BEL): Finalist and 3rd Runner-up with Abhayam, an AI women-safety surveillance system with real-time violence detection and SOS gestures.' },
+  { big: 'Top 14', text: 'BharatGen GenAI Hackathon (DST, Govt. of India): Finalist with Parenthood AI, for parents of children with ADHD & autism.' },
   { big: 'Winner', text: 'CodeAthon 2025 Hackathon.', accent: true },
   { big: '10+', text: 'National hackathon finals.' },
   { big: '#651', text: 'TCS CodeVita Season 13: Round 2 finalist, global rank.' },

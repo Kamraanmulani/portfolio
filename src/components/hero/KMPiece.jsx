@@ -46,9 +46,9 @@ const drift = (tk, T) => ({ dx: Math.sin(T * 0.7 + tk.ph) * 8, dy: Math.cos(T * 
 const abs = (x, y, extra) => ({ position: 'absolute', left: x, top: y, ...extra });
 
 const REEL = [
-  { n: '01', kicker: 'Experience · Mar 2026 → Present', big: 'IIT BOMBAY', size: 250, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'AI/ML Intern, TIH IIT Bombay. Leading a bank-statement digitization pipeline: OCR, NLP categorization, FOIR/DTI and fraud-risk signals for lending.', meta: 'FastAPI · OCR · NLP · Fintech' },
+  { n: '01', kicker: 'Experience · Mar 2026 → Present', big: 'IIT BOMBAY', size: 250, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'AI/ML Intern, TIH IIT Bombay. Led a team of 3 building StatementInsight: 9 bank formats, 300-page statements in ~40 s, lending analytics and fraud signals.', meta: 'FastAPI · NLP · Fintech' },
   { n: '02', kicker: 'Experience · Dec 2025 → Jan 2026', big: 'NIC', size: 560, bg: C.ink, fg: C.bg, bigC: C.red, sub: 'National Informatics Centre, Government of India. YOLO + LLaVA validation pipeline for offline, privacy-sensitive deployment.', meta: 'YOLO · LLaVA · Python' },
-  { n: '03', kicker: 'Open source · ragforge on npm', big: 'COUNT', size: 520, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'npm downloads. Query expansion, hybrid semantic retrieval and reranking for production RAG.', meta: 'Node.js · LangChain · Qdrant' },
+  { n: '03', kicker: 'Open source · ragforge on npm', big: 'COUNT', size: 520, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'npm downloads. Benchmarks and tunes RAG retrieval for your own documents, then returns accurate, cited answers.', meta: 'Node.js · LangChain · Qdrant' },
   { n: '04', kicker: 'Smart India Hackathon 2024', big: 'SIH ’24', size: 400, bg: C.ink, fg: C.bg, bigC: C.red, sub: '3rd Runner-up with Abhayam, an AI-driven women-safety surveillance. Plus 10+ national hackathon finals.', meta: 'Computer vision · React Native' },
 ];
 const CUT = 1.3;
@@ -57,7 +57,7 @@ const STATS = [
   { v: (p) => (9.938 * p).toFixed(3), suf: '', label: 'CGPA · B.E. IT (AI/ML)' },
   { v: (p) => String(Math.round(3 * p)).padStart(2, '0'), suf: '', label: 'AI/ML internships · IIT Bombay, NIC, KloudStac' },
   { v: (p) => String(Math.round(10 * p)), suf: '+', label: 'National hackathon finals' },
-  { v: (p) => String(Math.round(1000 * p)), suf: '+', label: 'npm downloads · ragforge' },
+  { v: (p) => String(Math.round(2200 * p)), suf: '+', label: 'npm downloads · ragforge' },
 ];
 
 function GridLayer({ T, CUES, guides }) {
@@ -256,7 +256,7 @@ function StatsBand({ T, CUES }) {
 function Cut({ T, start, end, d }) {
   const lt = T - start;
   const k = MOTION.enter(start, start + 0.4)(T);
-  const big = d.big === 'COUNT' ? Math.round(MOTION.enter(start + 0.1, start + 1.0, 0, 1000)(T)) + '+' : d.big;
+  const big = d.big === 'COUNT' ? Math.round(MOTION.enter(start + 0.1, start + 1.0, 0, 2200)(T)) + '+' : d.big;
   const gTop = 475 - d.size * 0.46;
   return (
     <Shot from={start} to={end}>
