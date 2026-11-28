@@ -106,6 +106,23 @@ function Experience() {
           <ul style={{ flex: '2 1 460px', margin: 0, paddingLeft: 18, fontSize: 17, lineHeight: 1.55, display: 'flex', flexDirection: 'column', gap: 10 }}>
             {e.points.map((pt) => <li key={pt}>{pt}</li>)}
           </ul>
+          {e.post && (
+            <a className="pm-frame post-card" href={e.post.href} target="_blank" rel="noopener noreferrer">
+              <span className="pm-bar" aria-hidden="true">
+                <span className="pm-dots"><i></i><i></i><i></i></span>
+                <span className="pm-url">LinkedIn post</span>
+                <span className="pm-open">Open ↗</span>
+              </span>
+              <span className="post-body">
+                <img className="post-img" src={e.post.img} width={e.post.w} height={e.post.h} alt={e.post.alt} loading="lazy" decoding="async" />
+                <span className="post-text">
+                  <span className="post-quote">“{e.post.quote}”</span>
+                  <span className="post-meta">{e.post.meta}</span>
+                  <span className="post-cta">View post on LinkedIn →</span>
+                </span>
+              </span>
+            </a>
+          )}
         </div>
       ))}
     </section>

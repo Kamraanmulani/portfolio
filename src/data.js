@@ -118,6 +118,14 @@ export const EXPERIENCE = [
       'Built a multi-stage validation pipeline combining YOLO object detection and LLaVA vision-language models to structure, validate and flag anomalies across large volumes of employee image data.',
       'Implemented rule-based data-quality and verification logic with structured reporting in Python, optimized for offline, privacy-sensitive, government-grade deployment.',
     ],
+    post: {
+      href: 'https://www.linkedin.com/posts/kamraan-mulani-944166223_nationalinformaticscentre-nic-digitalindia-ugcPost-7412190062936834049-qx6e/',
+      img: '/projects/nic-linkedin.webp',
+      w: 720, h: 910,
+      alt: 'Kamraan Mulani standing beside the NIC Maharashtra sign at the National Informatics Centre office',
+      quote: 'From studying AI concepts in classrooms to seeing how technology runs national-scale systems, the transition has been eye-opening.',
+      meta: 'Digital India Internship Programme · NIC Mumbai',
+    },
   },
   {
     when: 'Jun 2025 - Oct 2025',
