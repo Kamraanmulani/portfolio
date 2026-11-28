@@ -1,4 +1,4 @@
-/* Modernist — design-system tokens and component classes (ported from the Claude Design project). */
+/* Modernist: design-system tokens and component classes (ported from the Claude Design project). */
 
 :root {
   --color-bg: #f3f2f2;
@@ -60,7 +60,7 @@
   color-scheme: light;
 }
 
-/* Dark theme — same overrides the design applied at runtime (KM_DARK). */
+/* Dark theme: same overrides the design applied at runtime (KM_DARK). */
 :root[data-theme="dark"] {
   --color-bg: #201e1d;
   --color-surface: #2d2b2b;
@@ -117,7 +117,7 @@ figure { margin: 0; }
 :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
 ::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
 
-/* — buttons — */
+/* buttons */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   cursor: pointer; text-decoration: none;
@@ -139,7 +139,7 @@ figure { margin: 0; }
 .btn-ghost:hover { background: color-mix(in srgb, var(--color-accent) 10%, transparent); }
 .btn-ghost:active { background: color-mix(in srgb, var(--color-accent) 18%, transparent); }
 
-/* — tags — */
+/* tags */
 .tag {
   display: inline-flex; align-items: center; font-size: 11px;
   letter-spacing: 0.02em; padding: 3px 10px;

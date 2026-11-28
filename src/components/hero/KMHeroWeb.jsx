@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { CompositionContext, CUES, END } from './composition.jsx';
 import KMPiece from './KMPiece.jsx';
 
-// Live web runner for the KM hero composition — no video transport. Plays once, holds on the lockup.
+// Live web runner for the KM hero composition (no video transport). Plays once, holds on the lockup.
 export default function KMHeroWeb() {
   const box = useRef(null);
   const [T, setT] = useState(0);

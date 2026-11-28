@@ -46,10 +46,10 @@ const drift = (tk, T) => ({ dx: Math.sin(T * 0.7 + tk.ph) * 8, dy: Math.cos(T * 
 const abs = (x, y, extra) => ({ position: 'absolute', left: x, top: y, ...extra });
 
 const REEL = [
-  { n: '01', kicker: 'Experience — Mar 2026 → Present', big: 'IIT BOMBAY', size: 250, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'AI/ML Intern, TIH IIT Bombay. Leading a bank-statement digitization pipeline: OCR, NLP categorization, FOIR/DTI and fraud-risk signals for lending.', meta: 'FastAPI · OCR · NLP · Fintech' },
-  { n: '02', kicker: 'Experience — Dec 2025 → Jan 2026', big: 'NIC', size: 560, bg: C.ink, fg: C.bg, bigC: C.red, sub: 'National Informatics Centre, Government of India. YOLO + LLaVA validation pipeline for offline, privacy-sensitive deployment.', meta: 'YOLO · LLaVA · Python' },
-  { n: '03', kicker: 'Open source — ragforge on npm', big: 'COUNT', size: 520, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'npm downloads. Query expansion, hybrid semantic retrieval and reranking for production RAG.', meta: 'Node.js · LangChain · Qdrant' },
-  { n: '04', kicker: 'Smart India Hackathon 2024', big: 'SIH ’24', size: 400, bg: C.ink, fg: C.bg, bigC: C.red, sub: '3rd Runner-up with Abhayam — AI-driven women-safety surveillance. Plus 10+ national hackathon finals.', meta: 'Computer vision · React Native' },
+  { n: '01', kicker: 'Experience · Mar 2026 → Present', big: 'IIT BOMBAY', size: 250, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'AI/ML Intern, TIH IIT Bombay. Leading a bank-statement digitization pipeline: OCR, NLP categorization, FOIR/DTI and fraud-risk signals for lending.', meta: 'FastAPI · OCR · NLP · Fintech' },
+  { n: '02', kicker: 'Experience · Dec 2025 → Jan 2026', big: 'NIC', size: 560, bg: C.ink, fg: C.bg, bigC: C.red, sub: 'National Informatics Centre, Government of India. YOLO + LLaVA validation pipeline for offline, privacy-sensitive deployment.', meta: 'YOLO · LLaVA · Python' },
+  { n: '03', kicker: 'Open source · ragforge on npm', big: 'COUNT', size: 520, bg: C.red, fg: C.onRed, bigC: C.onRed, sub: 'npm downloads. Query expansion, hybrid semantic retrieval and reranking for production RAG.', meta: 'Node.js · LangChain · Qdrant' },
+  { n: '04', kicker: 'Smart India Hackathon 2024', big: 'SIH ’24', size: 400, bg: C.ink, fg: C.bg, bigC: C.red, sub: '3rd Runner-up with Abhayam, an AI-driven women-safety surveillance. Plus 10+ national hackathon finals.', meta: 'Computer vision · React Native' },
 ];
 const CUT = 1.3;
 
@@ -92,7 +92,7 @@ function TopBar({ T }) {
 
 function StatusBar({ T, CUES }) {
   const msgs = [
-    { at: 0.9, txt: 'Indexing résumé.pdf — 36 chunks' },
+    { at: 0.9, txt: 'Indexing résumé.pdf · 36 chunks' },
     { at: CUES.Query + 0.2, txt: 'Embedding query → 1536-d vector' },
     { at: CUES.Retrieve, txt: 'Retrieved top-13 · cosine · reranked' },
     { at: CUES.Reel, txt: 'Streaming context' },
@@ -103,7 +103,7 @@ function StatusBar({ T, CUES }) {
   if (hero) {
     return (
       <Fragment>
-        <div style={abs(X0, 976, { fontSize: 22, fontWeight: 600, color: C.ink })}>B.E. Information Technology (AI/ML) — Vidyalankar Institute of Technology, Mumbai · 2023–27</div>
+        <div style={abs(X0, 976, { fontSize: 22, fontWeight: 600, color: C.ink })}>B.E. Information Technology (AI/ML), Vidyalankar Institute of Technology, Mumbai · 2023-27</div>
         <div style={abs(X0 + 5 * CW + 14, 976, { display: 'flex', gap: 28, fontSize: 22, fontWeight: 800, color: C.ink })}>
           <span>GitHub</span><span>LinkedIn</span><span>LeetCode</span><span>Hashnode</span>
         </div>
